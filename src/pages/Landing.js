@@ -10,7 +10,7 @@ import {
 const Landing = ({ isLogin }) => {
   return (
     <>
-      {/* <Hero isLogin={isLogin} /> */}
+      <Hero isLogin={isLogin} />
       <Features />
       <InfoCard />
       <Testimonials />
